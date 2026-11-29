@@ -61,8 +61,8 @@ Also on [PhilArchive](https://philarchive.org/rec/SETTOQ) and [Google Scholar](h
 <sub>yesterday — created a branch in [puffer-party](https://github.com/wowneutral/puffer-party)</sub><br>
 <sub>8 days ago — created a branch in [portfolio-drafts](https://github.com/wowneutral/portfolio-drafts)</sub><br>
 <sub>7 days ago — pushed 1 commit to [portfolio-drafts](https://github.com/wowneutral/portfolio-drafts)</sub><br>
+<sub>8 days ago — pushed 1 commit to [portfolio-drafts](https://github.com/wowneutral/portfolio-drafts)</sub><br>
 <sub>7 days ago — pushed 1 commit to [emerging-tech-site](https://github.com/wowneutral/emerging-tech-site)</sub><br>
-<sub>10 days ago — pushed 1 commit to [skeptical-draft2](https://github.com/wowneutral/skeptical-draft2)</sub><br>
 <!-- ACTIVITY:END -->
 
 #### Elsewhere
