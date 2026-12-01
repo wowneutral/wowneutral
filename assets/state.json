@@ -45,6 +45,7 @@
    true,
    true,
    true,
+   true,
    true
   ],
   "skeptical": [
@@ -92,9 +93,11 @@
    true,
    true,
    true,
+   true,
    true
   ],
   "portfolio": [
+   true,
    true,
    true,
    true,
@@ -238,6 +241,12 @@
    "followers": 2,
    "views": 20,
    "downloads": 9
+  },
+  "2026-12-01": {
+   "stars": 5,
+   "followers": 2,
+   "views": 21,
+   "downloads": 10
   }
  }
 }
