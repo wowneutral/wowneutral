@@ -42,7 +42,7 @@ I run **[MITEZ](https://mitez.org)**, free one-to-one mentorship in whatever you
 <!-- WORK:START -->
 | Project | What it is | Live |
 | --- | --- | --- |
-| **[Spread](https://wowneutral.github.io/spread/)** | Free, open-source card cutting and flowing for debaters on Chromebooks. A Verbatim alternative that works offline. | <sub>[pushed 2 months ago](https://github.com/wowneutral/spread) · 2 stars</sub> |
+| **[Spread](https://wowneutral.github.io/spread/)** | Free, open-source card cutting and flowing for debaters on Chromebooks. A Verbatim alternative that works offline. | <sub>[pushed 3 months ago](https://github.com/wowneutral/spread) · 2 stars</sub> |
 | **[Skeptical](https://skeptical.pages.dev)** | The team's site, with a Discord sign-in portal for coaches. React, GSAP, Cloudflare Pages and D1. | <sub></sub> |
 | **[MITEZ](https://mitez.org)** | The nonprofit's site. React and Vite. | <sub>[pushed 3 months ago](https://github.com/wowneutral/mitez-site) · 1 star</sub> |
 | **[A Living World](https://armaanseth.pages.dev)** | My portfolio, built as one scrolling three.js scene. | <sub></sub> |
@@ -58,11 +58,11 @@ Also on [PhilArchive](https://philarchive.org/rec/SETTOQ) and [Google Scholar](h
 #### Lately
 
 <!-- ACTIVITY:START -->
-<sub>yesterday — pushed 1 commit to [portfolio-drafts](https://github.com/wowneutral/portfolio-drafts)</sub><br>
-<sub>4 days ago — created a branch in [puffer-party](https://github.com/wowneutral/puffer-party)</sub><br>
-<sub>11 days ago — created a branch in [portfolio-drafts](https://github.com/wowneutral/portfolio-drafts)</sub><br>
-<sub>10 days ago — pushed 1 commit to [portfolio-drafts](https://github.com/wowneutral/portfolio-drafts)</sub><br>
+<sub>2 days ago — pushed 1 commit to [portfolio-drafts](https://github.com/wowneutral/portfolio-drafts)</sub><br>
+<sub>5 days ago — created a branch in [puffer-party](https://github.com/wowneutral/puffer-party)</sub><br>
+<sub>12 days ago — created a branch in [portfolio-drafts](https://github.com/wowneutral/portfolio-drafts)</sub><br>
 <sub>11 days ago — pushed 1 commit to [portfolio-drafts](https://github.com/wowneutral/portfolio-drafts)</sub><br>
+<sub>12 days ago — pushed 1 commit to [portfolio-drafts](https://github.com/wowneutral/portfolio-drafts)</sub><br>
 <!-- ACTIVITY:END -->
 
 #### Elsewhere
