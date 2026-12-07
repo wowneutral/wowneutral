@@ -58,9 +58,9 @@ Also on [PhilArchive](https://philarchive.org/rec/SETTOQ) and [Google Scholar](h
 #### Lately
 
 <!-- ACTIVITY:START -->
-<sub>yesterday — pushed 1 commit to [redacted-for-safety](https://github.com/wowneutral/redacted-for-safety)</sub><br>
-<sub>yesterday — created a branch in [redacted-for-safety](https://github.com/wowneutral/redacted-for-safety)</sub><br>
-<sub>5 days ago — pushed 1 commit to [portfolio-drafts](https://github.com/wowneutral/portfolio-drafts)</sub><br>
+<sub>2 days ago — pushed 1 commit to [redacted-for-safety](https://github.com/wowneutral/redacted-for-safety)</sub><br>
+<sub>2 days ago — created a branch in [redacted-for-safety](https://github.com/wowneutral/redacted-for-safety)</sub><br>
+<sub>6 days ago — pushed 1 commit to [portfolio-drafts](https://github.com/wowneutral/portfolio-drafts)</sub><br>
 <sub>9 days ago — created a branch in [puffer-party](https://github.com/wowneutral/puffer-party)</sub><br>
 <sub>16 days ago — created a branch in [portfolio-drafts](https://github.com/wowneutral/portfolio-drafts)</sub><br>
 <!-- ACTIVITY:END -->
