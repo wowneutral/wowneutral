@@ -152,12 +152,6 @@
   ]
  },
  "daily": {
-  "2026-11-16": {
-   "stars": 5,
-   "followers": 2,
-   "views": 14,
-   "downloads": 8
-  },
   "2026-11-17": {
    "stars": 5,
    "followers": 2,
@@ -331,6 +325,12 @@
    "followers": 2,
    "views": 28,
    "downloads": 16
+  },
+  "2026-12-17": {
+   "stars": 5,
+   "followers": 2,
+   "views": null,
+   "downloads": null
   }
  }
 }
