@@ -59,10 +59,10 @@ Also on [PhilArchive](https://philarchive.org/rec/SETTOQ) and [Google Scholar](h
 
 <!-- ACTIVITY:START -->
 <sub>12 hours ago — pushed 1 commit to [g-ville](https://github.com/wowneutral/g-ville)</sub><br>
-<sub>15 hours ago — pushed 1 commit to [g-ville](https://github.com/wowneutral/g-ville)</sub><br>
-<sub>17 hours ago — pushed 1 commit to [g-ville](https://github.com/wowneutral/g-ville)</sub><br>
-<sub>19 hours ago — pushed 1 commit to [g-ville](https://github.com/wowneutral/g-ville)</sub><br>
-<sub>11 days ago — pushed 1 commit to [redacted-for-safety](https://github.com/wowneutral/redacted-for-safety)</sub><br>
+<sub>18 hours ago — pushed 1 commit to [g-ville](https://github.com/wowneutral/g-ville)</sub><br>
+<sub>21 hours ago — pushed 1 commit to [g-ville](https://github.com/wowneutral/g-ville)</sub><br>
+<sub>23 hours ago — pushed 1 commit to [g-ville](https://github.com/wowneutral/g-ville)</sub><br>
+<sub>yesterday — pushed 1 commit to [g-ville](https://github.com/wowneutral/g-ville)</sub><br>
 <!-- ACTIVITY:END -->
 
 #### Elsewhere
