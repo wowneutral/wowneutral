@@ -2,7 +2,7 @@
 
 ### Armaan Seth
 
-Fourteen, Gainesville, Florida. I debate, I coach, and I build the websites for both.
+Fourteen, GNV, FL. I debate, and I coach! I love philosophy, and I'm an underground master coder
 
 I run **[MITEZ](https://mitez.org)**, free one-to-one mentorship in whatever you want to learn, and I'm head coach of **[Skeptical](https://skeptical.pages.dev)**, an independent Lincoln-Douglas team. Most of what I write is for the people in those two rooms.
 
