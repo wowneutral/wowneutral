@@ -61,8 +61,8 @@ Also on [PhilArchive](https://philarchive.org/rec/SETTOQ) and [Google Scholar](h
 <sub>5 days ago — pushed 1 commit to [hdyk](https://github.com/wowneutral/hdyk)</sub><br>
 <sub>8 days ago — created a branch in [hdyk](https://github.com/wowneutral/hdyk)</sub><br>
 <sub>13 days ago — pushed 1 commit to [g-ville](https://github.com/wowneutral/g-ville)</sub><br>
-<sub>12 days ago — pushed 1 commit to [g-ville](https://github.com/wowneutral/g-ville)</sub><br>
 <sub>24 days ago — pushed 1 commit to [redacted-for-safety](https://github.com/wowneutral/redacted-for-safety)</sub><br>
+<sub>24 days ago — created a branch in [redacted-for-safety](https://github.com/wowneutral/redacted-for-safety)</sub><br>
 <!-- ACTIVITY:END -->
 
 #### Elsewhere
