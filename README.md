@@ -42,7 +42,7 @@ I run **[MITEZ](https://mitez.org)**, free one-to-one mentorship in whatever you
 <!-- WORK:START -->
 | Project | What it is | Live |
 | --- | --- | --- |
-| **[Spread](https://wowneutral.github.io/spread/)** | Free, open-source card cutting and flowing for debaters on Chromebooks. A Verbatim alternative that works offline. | <sub>[pushed 3 months ago](https://github.com/wowneutral/spread) · 2 stars</sub> |
+| **[Spread](https://wowneutral.github.io/spread/)** | Free, open-source card cutting and flowing for debaters on Chromebooks. A Verbatim alternative that works offline. | <sub>[pushed 4 months ago](https://github.com/wowneutral/spread) · 2 stars</sub> |
 | **[Skeptical](https://skeptical.pages.dev)** | The team's site, with a Discord sign-in portal for coaches. React, GSAP, Cloudflare Pages and D1. | <sub></sub> |
 | **[MITEZ](https://mitez.org)** | The nonprofit's site. React and Vite. | <sub>[pushed 4 months ago](https://github.com/wowneutral/mitez-site) · 1 star</sub> |
 | **[A Living World](https://armaanseth.pages.dev)** | My portfolio, built as one scrolling three.js scene. | <sub></sub> |
@@ -61,8 +61,8 @@ Also on [PhilArchive](https://philarchive.org/rec/SETTOQ) and [Google Scholar](h
 <sub>8 days ago — pushed 1 commit to [hdyk](https://github.com/wowneutral/hdyk)</sub><br>
 <sub>11 days ago — created a branch in [hdyk](https://github.com/wowneutral/hdyk)</sub><br>
 <sub>16 days ago — pushed 1 commit to [g-ville](https://github.com/wowneutral/g-ville)</sub><br>
-<sub>15 days ago — pushed 1 commit to [g-ville](https://github.com/wowneutral/g-ville)</sub><br>
 <sub>27 days ago — pushed 1 commit to [redacted-for-safety](https://github.com/wowneutral/redacted-for-safety)</sub><br>
+<sub>27 days ago — created a branch in [redacted-for-safety](https://github.com/wowneutral/redacted-for-safety)</sub><br>
 <!-- ACTIVITY:END -->
 
 #### Elsewhere
